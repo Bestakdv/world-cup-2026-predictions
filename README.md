@@ -72,9 +72,6 @@ Worst misses: Uruguay vs Cape Verde (predicted Home win, actual 2-2); Spain vs C
 
 Full match-by-match comparison: [`output/scored_2026.csv`](output/scored_2026.csv).
 
-============================================================
-(Walk-forward expectation was 54.5%; compare honestly against 58.3%.)
-
 ## Project structure
 
 ```
