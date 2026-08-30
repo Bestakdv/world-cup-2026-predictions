@@ -1,0 +1,73 @@
+Date,Round,home_team,away_team,pred_home_score,pred_away_score,pred_scoreline,pred_winner,prob_home_win,prob_draw,prob_away_win,outcome_blend,expected_home_goals,expected_away_goals,home_elo,away_elo,home_fifa_rank,away_fifa_rank
+2026-06-11,Group stage,Mexico,South Africa,2,1,2-1,Mexico,0.554,0.221,0.224,0.15,2.11,1.14,1527.7,1484.2,14,60
+2026-06-11,Group stage,Korea Republic,Czechia,0,1,0-1,Czechia,0.311,0.271,0.418,0.15,1.32,1.5,1422.6,1489.1,25,39
+2026-06-12,Group stage,Canada,Bosnia-Herzegovina,1,0,1-0,Canada,0.413,0.263,0.324,0.15,1.48,1.17,1424.8,1487.9,30,64
+2026-06-12,Group stage,United States,Paraguay,0,1,0-1,Paraguay,0.28,0.262,0.458,0.15,1.17,1.51,1457.7,1495.0,17,40
+2026-06-13,Group stage,Qatar,Switzerland,0,1,0-1,Switzerland,0.227,0.259,0.515,0.15,0.98,1.51,1451.1,1505.0,57,19
+2026-06-13,Group stage,Brazil,Morocco,1,0,1-0,Brazil,0.621,0.225,0.154,0.15,1.91,0.76,1676.5,1490.3,6,7
+2026-06-13,Group stage,Haiti,Scotland,0,1,0-1,Scotland,0.171,0.218,0.611,0.15,0.93,1.95,1459.0,1446.1,83,42
+2026-06-13,Group stage,Australia,Türkiye,0,1,0-1,Türkiye,0.267,0.289,0.445,0.15,0.95,1.26,1461.8,1545.4,27,22
+2026-06-14,Group stage,Germany,Curaçao,2,0,2-0,Germany,0.71,0.174,0.116,0.15,2.35,0.7,1680.0,1500.0,10,82
+2026-06-14,Group stage,Netherlands,Japan,1,0,1-0,Netherlands,0.584,0.234,0.182,0.15,1.83,0.86,1711.9,1479.6,8,18
+2026-06-14,Group stage,Côte d'Ivoire,Ecuador,0,1,0-1,Ecuador,0.218,0.268,0.514,0.15,0.91,1.56,1487.3,1525.9,33,23
+2026-06-14,Group stage,Sweden,Tunisia,1,0,1-0,Sweden,0.559,0.244,0.197,0.15,1.8,0.91,1546.0,1448.7,38,46
+2026-06-15,Group stage,Belgium,Egypt,1,0,1-0,Belgium,0.617,0.234,0.148,0.15,1.84,0.68,1593.1,1437.3,9,29
+2026-06-15,Group stage,Spain,Cape Verde,2,0,2-0,Spain,0.713,0.172,0.115,0.15,2.44,0.66,1602.2,1500.0,2,67
+2026-06-15,Group stage,IR Iran,New Zealand,1,0,1-0,IR Iran,0.421,0.271,0.308,0.15,1.48,1.13,1432.7,1478.7,20,85
+2026-06-15,Group stage,Saudi Arabia,Uruguay,0,1,0-1,Uruguay,0.238,0.264,0.498,0.15,0.95,1.37,1418.0,1552.8,61,16
+2026-06-16,Group stage,France,Senegal,2,0,2-0,France,0.63,0.215,0.155,0.15,2.14,0.85,1694.1,1533.4,3,15
+2026-06-16,Group stage,Iraq,Norway,0,1,0-1,Norway,0.277,0.275,0.448,0.15,1.02,1.3,1451.2,1509.5,56,31
+2026-06-16,Group stage,Argentina,Algeria,2,0,2-0,Argentina,0.701,0.181,0.118,0.15,2.46,0.79,1659.5,1460.1,1,28
+2026-06-16,Group stage,Austria,Jordan,1,0,1-0,Austria,0.51,0.243,0.247,0.15,1.78,1.07,1506.6,1500.0,24,63
+2026-06-17,Group stage,Portugal,Congo DR,2,0,2-0,Portugal,0.624,0.224,0.152,0.15,2.03,0.8,1552.2,1459.4,5,45
+2026-06-17,Group stage,England,Croatia,1,0,1-0,England,0.452,0.277,0.271,0.15,1.48,0.99,1580.5,1582.7,4,11
+2026-06-17,Group stage,Ghana,Panama,0,1,0-1,Panama,0.295,0.31,0.395,0.15,0.93,1.11,1490.7,1456.3,73,34
+2026-06-17,Group stage,Uzbekistan,Colombia,0,1,0-1,Colombia,0.154,0.218,0.629,0.15,0.76,1.81,1500.0,1533.4,50,13
+2026-06-18,Group stage,Czechia,South Africa,1,0,1-0,Czechia,0.418,0.263,0.32,0.15,1.53,1.22,1489.1,1484.2,39,60
+2026-06-18,Group stage,Switzerland,Bosnia-Herzegovina,2,1,2-1,Switzerland,0.441,0.251,0.309,0.15,1.69,1.28,1505.0,1487.9,19,64
+2026-06-18,Group stage,Canada,Qatar,1,2,1-2,Qatar,0.358,0.245,0.397,0.15,1.57,1.61,1424.8,1451.1,30,57
+2026-06-18,Group stage,Mexico,Korea Republic,1,0,1-0,Mexico,0.449,0.264,0.287,0.15,1.57,1.11,1527.7,1422.6,14,25
+2026-06-19,Group stage,United States,Australia,1,0,1-0,United States,0.393,0.291,0.316,0.15,1.32,1.09,1457.7,1461.8,17,27
+2026-06-19,Group stage,Scotland,Morocco,0,1,0-1,Morocco,0.344,0.293,0.362,0.15,1.22,1.21,1446.1,1490.3,42,7
+2026-06-19,Group stage,Türkiye,Paraguay,1,0,1-0,Türkiye,0.442,0.262,0.296,0.15,1.57,1.24,1545.4,1495.0,22,40
+2026-06-19,Group stage,Brazil,Haiti,2,0,2-0,Brazil,0.7,0.186,0.114,0.15,2.18,0.63,1676.5,1459.0,6,83
+2026-06-20,Group stage,Netherlands,Sweden,1,0,1-0,Netherlands,0.449,0.27,0.281,0.15,1.44,0.97,1711.9,1546.0,8,38
+2026-06-20,Group stage,Germany,Côte d'Ivoire,2,0,2-0,Germany,0.653,0.207,0.14,0.15,2.1,0.76,1680.0,1487.3,10,33
+2026-06-20,Group stage,Ecuador,Curaçao,1,0,1-0,Ecuador,0.503,0.256,0.241,0.15,1.68,0.95,1525.9,1500.0,23,82
+2026-06-20,Group stage,Tunisia,Japan,0,1,0-1,Japan,0.247,0.299,0.454,0.15,0.87,1.24,1448.7,1479.6,46,18
+2026-06-21,Group stage,Spain,Saudi Arabia,2,0,2-0,Spain,0.688,0.181,0.131,0.15,2.35,0.81,1602.2,1418.0,2,61
+2026-06-21,Group stage,Belgium,IR Iran,1,0,1-0,Belgium,0.544,0.27,0.186,0.15,1.53,0.73,1593.1,1432.7,9,20
+2026-06-21,Group stage,Uruguay,Cape Verde,2,0,2-0,Uruguay,0.703,0.17,0.127,0.15,2.57,0.8,1552.8,1500.0,16,67
+2026-06-21,Group stage,New Zealand,Egypt,0,1,0-1,Egypt,0.215,0.247,0.538,0.15,0.96,1.69,1478.7,1437.3,85,29
+2026-06-22,Group stage,Argentina,Austria,1,0,1-0,Argentina,0.464,0.274,0.262,0.15,1.53,1.03,1659.5,1506.6,1,24
+2026-06-22,Group stage,France,Iraq,2,0,2-0,France,0.618,0.219,0.163,0.15,2.05,0.88,1694.1,1451.2,3,56
+2026-06-22,Group stage,Norway,Senegal,0,1,0-1,Senegal,0.291,0.276,0.433,0.15,1.13,1.39,1509.5,1533.4,31,15
+2026-06-22,Group stage,Jordan,Algeria,0,1,0-1,Algeria,0.244,0.262,0.494,0.15,1.03,1.59,1500.0,1460.1,63,28
+2026-06-23,Group stage,Portugal,Uzbekistan,2,0,2-0,Portugal,0.673,0.199,0.128,0.15,2.25,0.72,1552.2,1500.0,5,50
+2026-06-23,Group stage,England,Ghana,2,0,2-0,England,0.671,0.189,0.141,0.15,2.44,0.83,1580.5,1490.7,4,73
+2026-06-23,Group stage,Panama,Croatia,0,1,0-1,Croatia,0.189,0.251,0.559,0.15,0.81,1.55,1456.3,1582.7,34,11
+2026-06-23,Group stage,Colombia,Congo DR,1,0,1-0,Colombia,0.556,0.26,0.184,0.15,1.62,0.76,1533.4,1459.4,13,45
+2026-06-24,Group stage,Switzerland,Canada,1,0,1-0,Switzerland,0.539,0.247,0.215,0.15,1.87,1.01,1505.0,1424.8,19,30
+2026-06-24,Group stage,Bosnia-Herzegovina,Qatar,2,1,2-1,Bosnia-Herzegovina,0.458,0.245,0.297,0.15,1.84,1.4,1487.9,1451.1,64,57
+2026-06-24,Group stage,Scotland,Brazil,0,1,0-1,Brazil,0.223,0.249,0.529,0.15,1.0,1.56,1446.1,1676.5,42,6
+2026-06-24,Group stage,Morocco,Haiti,1,0,1-0,Morocco,0.457,0.284,0.259,0.15,1.41,0.9,1490.3,1459.0,7,83
+2026-06-24,Group stage,South Africa,Korea Republic,0,1,0-1,Korea Republic,0.234,0.277,0.489,0.15,0.91,1.39,1484.2,1422.6,60,25
+2026-06-24,Group stage,Czechia,Mexico,0,1,0-1,Mexico,0.262,0.264,0.474,0.15,1.06,1.43,1489.1,1527.7,39,14
+2026-06-25,Group stage,Curaçao,Côte d'Ivoire,0,1,0-1,Côte d'Ivoire,0.17,0.216,0.614,0.15,0.89,1.91,1500.0,1487.3,82,33
+2026-06-25,Group stage,Ecuador,Germany,0,1,0-1,Germany,0.231,0.237,0.531,0.15,1.1,1.69,1525.9,1680.0,23,10
+2026-06-25,Group stage,Japan,Sweden,0,1,0-1,Sweden,0.315,0.266,0.419,0.15,1.3,1.45,1479.6,1546.0,18,38
+2026-06-25,Group stage,Tunisia,Netherlands,0,1,0-1,Netherlands,0.164,0.253,0.584,0.15,0.68,1.45,1448.7,1711.9,46,8
+2026-06-25,Group stage,Paraguay,Australia,1,0,1-0,Paraguay,0.427,0.292,0.281,0.15,1.39,1.0,1495.0,1461.8,40,27
+2026-06-25,Group stage,Türkiye,United States,1,0,1-0,Türkiye,0.497,0.265,0.238,0.15,1.65,0.97,1545.4,1457.7,22,17
+2026-06-26,Group stage,Norway,France,0,1,0-1,France,0.137,0.216,0.647,0.15,0.74,1.88,1509.5,1694.1,31,3
+2026-06-26,Group stage,Senegal,Iraq,2,0,2-0,Senegal,0.594,0.223,0.182,0.15,2.05,0.96,1533.4,1451.2,15,56
+2026-06-26,Group stage,Uruguay,Spain,0,1,0-1,Spain,0.302,0.278,0.419,0.15,1.17,1.33,1552.8,1602.2,16,2
+2026-06-26,Group stage,Cape Verde,Saudi Arabia,1,0,1-0,Cape Verde,0.409,0.269,0.322,0.15,1.46,1.2,1500.0,1418.0,67,61
+2026-06-26,Group stage,Egypt,IR Iran,0,1,0-1,IR Iran,0.228,0.281,0.491,0.15,0.88,1.4,1437.3,1432.7,29,20
+2026-06-26,Group stage,New Zealand,Belgium,0,1,0-1,Belgium,0.144,0.231,0.625,0.15,0.69,1.67,1478.7,1593.1,85,9
+2026-06-27,Group stage,Panama,England,0,1,0-1,England,0.218,0.267,0.515,0.15,0.85,1.33,1456.3,1580.5,34,4
+2026-06-27,Group stage,Croatia,Ghana,2,1,2-1,Croatia,0.585,0.218,0.197,0.15,2.24,1.12,1582.7,1490.7,11,73
+2026-06-27,Group stage,Colombia,Portugal,0,1,0-1,Portugal,0.333,0.298,0.369,0.15,1.15,1.16,1533.4,1552.2,13,5
+2026-06-27,Group stage,Congo DR,Uzbekistan,1,0,1-0,Congo DR,0.385,0.32,0.295,0.15,1.08,0.79,1459.4,1500.0,45,50
+2026-06-27,Group stage,Jordan,Argentina,0,1,0-1,Argentina,0.122,0.191,0.687,0.15,0.72,1.99,1500.0,1659.5,63,1
+2026-06-27,Group stage,Algeria,Austria,0,1,0-1,Austria,0.242,0.287,0.47,0.15,0.88,1.29,1460.1,1506.6,28,24
