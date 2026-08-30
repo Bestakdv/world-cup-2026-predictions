@@ -53,6 +53,28 @@ Results from the current pipeline run:
 
 Predicting win/draw/loss in international football is genuinely hard (bookmakers land around 55–60% on top leagues), so beating the naive baseline by 11+ points out-of-sample — with zero look-ahead leakage — is the headline result. Running the pipeline prints all metrics before writing predictions.
 
+## How it did: the real 2026 group stage
+
+The model was trained only on 1930-2022 data, so the 2026 group stage
+is a true out-of-sample test. Scored against the actual results of all
+72 group-stage matches:
+
+| Metric | Value |
+|--------|:---:|
+| Outcome accuracy (72 matches) | **58.3%** |
+| Best constant-guess baseline (hindsight) | 47.2% |
+| Log loss | 0.93 |
+| Exact scoreline rate | 9.7% |
+
+Highest-confidence correct calls: Germany vs Curaçao (predicted H, actual 7-1); Argentina vs Algeria (predicted H, actual 3-0); Brazil vs Haiti (predicted H, actual 3-0).
+
+Worst misses: Uruguay vs Cape Verde (predicted H, actual 2-2); Spain vs Cape Verde (predicted H, actual 0-0); England vs Ghana (predicted H, actual 0-0).
+
+Full match-by-match comparison: [`output/scored_2026.csv`](output/scored_2026.csv).
+
+============================================================
+(Walk-forward expectation was 54.5%; compare honestly against 58.3%.)
+
 ## Project structure
 
 ```
