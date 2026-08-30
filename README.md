@@ -66,9 +66,9 @@ is a true out-of-sample test. Scored against the actual results of all
 | Log loss | 0.93 |
 | Exact scoreline rate | 9.7% |
 
-Highest-confidence correct calls: Germany vs Curaçao (predicted H, actual 7-1); Argentina vs Algeria (predicted H, actual 3-0); Brazil vs Haiti (predicted H, actual 3-0).
+Highest-confidence correct calls: Germany vs Curaçao (predicted Home win, actual 7-1); Argentina vs Algeria (predicted Home win, actual 3-0); Brazil vs Haiti (predicted Home win, actual 3-0).
 
-Worst misses: Uruguay vs Cape Verde (predicted H, actual 2-2); Spain vs Cape Verde (predicted H, actual 0-0); England vs Ghana (predicted H, actual 0-0).
+Worst misses: Uruguay vs Cape Verde (predicted Home win, actual 2-2); Spain vs Cape Verde (predicted Home win, actual 0-0); England vs Ghana (predicted Home win, actual 0-0).
 
 Full match-by-match comparison: [`output/scored_2026.csv`](output/scored_2026.csv).
 
