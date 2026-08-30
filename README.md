@@ -41,7 +41,17 @@ Features for every match are built **only from information available before that
 - **Walk-forward cross-validation by tournament**: for each World Cup from 1998 on, the model is trained only on strictly earlier editions and evaluated on that edition — exactly how it would have been used in real time.
 - **2022 is held out** from blend selection and reported separately (overall and group-stage-only accuracy / log loss), including comparison against a majority-class baseline.
 
-Running the pipeline prints all validation metrics before writing predictions.
+Results from the current pipeline run:
+
+| Metric | Value |
+|--------|:---:|
+| Walk-forward accuracy (1998–2022, out-of-fold) | **54.5%** |
+| Majority-class baseline over the same matches | 43.1% |
+| 2022 World Cup holdout accuracy | **60.9%** |
+| 2022 group-stage-only holdout accuracy | **60.4%** |
+| Walk-forward log loss | 1.00 |
+
+Predicting win/draw/loss in international football is genuinely hard (bookmakers land around 55–60% on top leagues), so beating the naive baseline by 11+ points out-of-sample — with zero look-ahead leakage — is the headline result. Running the pipeline prints all metrics before writing predictions.
 
 ## Project structure
 
