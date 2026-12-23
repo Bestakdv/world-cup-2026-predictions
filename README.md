@@ -70,7 +70,8 @@ Highest-confidence correct calls: Germany vs Curaçao (predicted Home win, actua
 
 Worst misses: Uruguay vs Cape Verde (predicted Home win, actual 2-2); Spain vs Cape Verde (predicted Home win, actual 0-0); England vs Ghana (predicted Home win, actual 0-0).
 
-Full match-by-match comparison: [`output/scored_2026.csv`](output/scored_2026.csv).
+To compare match by match, see the predictions in [`output/predictions_2026.csv`](output/predictions_2026.csv)
+and the actual results in [`data/results_2026.csv`](data/results_2026.csv).
 
 ## Project structure
 
@@ -82,6 +83,7 @@ Full match-by-match comparison: [`output/scored_2026.csv`](output/scored_2026.cs
 │   ├── fifa_ranking_20221006.csv# FIFA rankings before the 2022 World Cup
 │   ├── fifa_ranking_20260608.csv# FIFA rankings before the 2026 World Cup
 │   ├── schedule_2026.csv        # 2026 group-stage fixtures (72 matches)
+│   ├── results_2026.csv         # Actual 2026 group-stage results (72 matches)
 │   ├── wc_coaches_2026.csv      # 2026 squad coaches
 │   ├── wc_tournaments.csv       # Tournament metadata (hosts, field size, champions)
 │   └── ...                      # Groups, qualifying summaries, all-time team stats
